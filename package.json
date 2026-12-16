@@ -1,0 +1,70 @@
+{
+  "name": "@orizont3d/astronomy",
+  "version": "0.1.0",
+  "description": "Astronomy for maps: the Sun, the day, twilight, local time, seasons, the Moon, eclipses, planets and globe math. Pure TypeScript.",
+  "keywords": [
+    "map",
+    "gis",
+    "three",
+    "threejs",
+    "3d",
+    "orizont"
+  ],
+  "homepage": "https://github.com/orizont3d/astronomy#readme",
+  "bugs": {
+    "url": "https://github.com/orizont3d/astronomy/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/orizont3d/astronomy.git"
+  },
+  "license": "MIT",
+  "author": "Alexa Cristina (MapTheClouds)",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./three": {
+      "types": "./dist/three/index.d.ts",
+      "import": "./dist/three/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "THIRD_PARTY.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "suncalc": "^2.1.1"
+  },
+  "peerDependencies": {
+    "three": ">=0.170"
+  },
+  "peerDependenciesMeta": {
+    "three": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/three": "^0.170.0",
+    "three": "^0.170.0",
+    "typescript": "^5.6.0",
+    "vitest": "^5.1.2"
+  }
+}

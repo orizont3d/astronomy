@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "@orizont3d/astronomy"
+abstract: "Astronomy for maps: the Sun, the day, twilight, local time, seasons, the Moon, eclipses, planets and globe math. Pure TypeScript."
+authors:
+  - family-names: Alexa
+    given-names: Cristina
+    affiliation: "MapTheClouds"
+repository-code: "https://github.com/orizont3d/astronomy"
+version: 0.1.0
+license: MIT
+keywords:
+  - astronomy
+  - sun position
+  - sunrise
+  - eclipse
+  - maps
